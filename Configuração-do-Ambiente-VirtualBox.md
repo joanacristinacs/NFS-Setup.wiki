@@ -19,3 +19,5 @@
 ## Configuração de Rede
 
 Configure ambas as VMs para usar o adaptador de rede em modo `Host-Only Adapter`.
+
+![Configuração de Rede no VirtualBox](caminho/para/print-configuracao-rede.png)
