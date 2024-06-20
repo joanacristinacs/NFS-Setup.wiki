@@ -1,6 +1,10 @@
-Bem-vindo à documentação do projeto de configuração NFS!
+## Bem-vindo à documentação do projeto de configuração NFS!
 
-## Estrutura da Documentação
+![img nfs-2](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/3398f526-450b-4534-b3df-09e4763a3353)
+
+<br>
+
+### Estrutura da Documentação
 
 - [Configuração do Ambiente VirtualBox](Configuração-do-Ambiente-VirtualBox.md)
 - [Configuração NFS](Configuração-NFS/Servidor-NFS.md)
