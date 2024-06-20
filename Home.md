@@ -6,11 +6,10 @@
 
 ### Estrutura da Documentação
 
-- [Configuração do Ambiente VirtualBox](Configuração-do-Ambiente-VirtualBox.md)
-- [Configuração NFS](Configuração-NFS/Servidor-NFS.md)
-  - [Servidor NFS](Configuração-NFS/Servidor-NFS.md)
-  - [Cliente NFS](Configuração-NFS/Cliente-NFS.md)
-- [Interligação de Partição](Interligação-de-Partição.md)
-- [Transferência de Arquivos](Transferência-de-Arquivos.md)
-- [Especificações da Rede](Especificações-da-Rede.md)
-
+- Configuração do Ambiente <br>
+- Configuração NFS <br>
+  - Servidor NFS <br>
+  - Cliente NFS <br>
+- Interligação de Partição <br>
+- Transferência de Arquivos <br>
+- Especificações da Rede <br>
