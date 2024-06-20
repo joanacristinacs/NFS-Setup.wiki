@@ -6,10 +6,12 @@
 
 ### 📚 Estrutura da Documentação
 
+Explore os passos detalhados para configurar e otimizar seu ambiente NFS:
+
 - **Configuração do Ambiente**
 - **Configuração NFS**
-  - Servidor NFS
-  - Cliente NFS
+  - 🖥️ **Servidor NFS**
+  - 🖥️ **Cliente NFS**
 - **Interligação de Partição**
 - **Transferência de Arquivos**
 - **Especificações da Rede**
@@ -22,7 +24,7 @@ Esta documentação detalha o processo de configuração de um sistema de arquiv
 
 ---
 
-### 🌟 Objetivos do Projeto
+### 🌐 Objetivos do Projeto
 
 - Configurar e otimizar um servidor NFS.
 - Estabelecer uma conexão estável e rápida entre o servidor e o cliente.
@@ -30,5 +32,3 @@ Esta documentação detalha o processo de configuração de um sistema de arquiv
 - Documentar todo o processo para referência futura e melhoria contínua.
 
 ---
-
-🔍
