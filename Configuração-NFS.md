@@ -213,6 +213,9 @@
     iperf3 -s # No servidor
     iperf3 -c <IP_do_Servidor> # No cliente
     ```
+- **Conexão WiFi**:
+ - **Especificação**: IEEE 802.11ac
+ - **Velocidade**: Até 866.7 Mbps
 
 ### Observações Finais
 
