@@ -1,5 +1,8 @@
 # Configuração do Ambiente VirtualBox
 
+
+
+
 ## Configuração das Máquinas Virtuais
 
 ### Servidor NFS
