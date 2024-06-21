@@ -17,6 +17,12 @@
    sudo apt upgrade -y
    ```
 
+<br>
+
+![Captura de tela 2024-06-20 234033](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/81683f4c-607b-408c-a218-e3ba9a584c0e)
+
+<br>
+
 3. **Configurar Hostname**
 
    Configure o hostname para identificar facilmente a VM:
@@ -24,6 +30,12 @@
    ```bash
    sudo hostnamectl set-hostname nfs-server
    ```
+
+<br> 
+
+![Captura de tela 2024-06-20 235058](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/cd810797-fdf5-471b-a6b5-a6690b6cd8bb)
+
+<br>
 
 4. **Reiniciar a Máquina**
 
@@ -43,6 +55,12 @@
    sudo apt install nfs-kernel-server -y
    ```
 
+<br>
+
+![Captura de tela 2024-06-20 234358](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/26b61a11-e37a-47da-a875-7822b81c49c0)
+
+<br>
+
 2. **Criar o Diretório para Compartilhamento**
 
    Crie o diretório que será compartilhado via NFS:
@@ -50,6 +68,12 @@
    ```bash
    sudo mkdir -p /mnt/nfs_share
    ```
+
+<br>
+
+![Captura de tela 2024-06-20 235303](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/5a8a20ad-ef89-4046-85d4-2ac50b881389)
+
+<br>
 
 3. **Configurar Permissões**
 
@@ -59,6 +83,12 @@
    sudo chown nobody:nogroup /mnt/nfs_share
    sudo chmod 777 /mnt/nfs_share
    ```
+
+<br>
+
+![Captura de tela 2024-06-20 235704](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/33825e51-9079-4d2c-beb2-d68419bd6442)
+
+<br>
 
 4. **Configurar o Exports**
 
@@ -85,6 +115,16 @@
    sudo systemctl restart nfs-kernel-server
    sudo systemctl enable nfs-kernel-server
    ```
+
+<br> 
+
+![Captura de tela 2024-06-21 000056](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/7bd1b3e4-fa02-4bf9-98da-691206d8f77f)
+
+<br>
+
+![Captura de tela 2024-06-21 000123](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/07d1ac0d-c644-4518-a53a-c2beede48eba)
+
+<br>
 
 6. **Verificar Status do Servidor NFS**
 
@@ -137,6 +177,12 @@
    sudo apt install nfs-common -y
    ```
 
+<br>
+
+![Uploading Captura de tela 2024-06-21 000422.png…]()
+
+<br>
+
 2. **Criar Diretório de Montagem**
 
    Crie o diretório onde será montado o compartilhamento NFS:
@@ -162,6 +208,18 @@
    ```bash
    df -h /mnt/nfs_clientshare
    ```
+<br> 
+
+![Captura de tela 2024-06-21 000654](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/c83b6378-15e4-41c5-9824-a0f51fc8c578)
+<br> 
+
+´´´´
+
+<br> 
+
+![Captura de tela 2024-06-21 000700](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/9fb2507e-653b-4011-9235-f1f4759c795d)
+
+<br>
 
 5. **Configurar Montagem Automática (Opcional)**
 
@@ -170,6 +228,12 @@
    ```bash
    <IP_do_Servidor>:/mnt/nfs_share /mnt/nfs_clientshare nfs defaults 0 0
    ```
+
+<br>
+
+![Captura de tela 2024-06-21 001024](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/592cbbb9-03fe-49ce-87b1-614ffd0475c3)
+
+<br>
 
 ### Testar Cópias de Arquivos
 
@@ -189,6 +253,24 @@
    dd if=/dev/zero of=/mnt/nfs_clientshare/testfile_10GB bs=1G count=10
    ```
 
+<br> 
+
+![Captura de tela 2024-06-21 001449](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/51781894-dcc3-42c7-9d49-96b310c5f7d3)
+
+![Captura de tela 2024-06-21 001455](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/acc3da6d-b626-4e27-b23b-2c3279b6b24f)
+
+![Captura de tela 2024-06-21 001500](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/bab9a0e8-af08-4505-b29b-ac829651e073)
+
+![Captura de tela 2024-06-21 001504](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/234f9915-56c3-4e2c-bd1e-4b8695a3110a)
+
+![Captura de tela 2024-06-21 001508](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/9d2dd9d2-7bc2-4b7f-91be-51d4cc1e09b8)
+
+![Captura de tela 2024-06-21 001515](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/848e3a0b-9303-423b-9a36-7a1be866a4b1)
+
+![Captura de tela 2024-06-21 001519](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/3f54d325-f06d-4bba-8575-4866bec07071)
+
+<br>
+
 2. **Copiar Arquivos Usando `rsync`**
 
    Copie os arquivos e registre o tempo usando `rsync`:
@@ -202,6 +284,12 @@
    time rsync -avh --info=progress2 --stats /mnt/nfs_clientshare/testfile_5GB /mnt/nfs_clientshare/copy_5GB
    time rsync -avh --info=progress2 --stats /mnt/nfs_clientshare/testfile_10GB /mnt/nfs_clientshare/copy_10GB
    ```
+
+<br>
+
+![Captura de tela 2024-06-21 002113](https://github.com/joanacristinacs/NFS-Setup/assets/114433945/6192d3e3-c077-4f0b-be7f-9232d76a036f)
+
+<br> 
 
 ### Considerações sobre Conexão
 
