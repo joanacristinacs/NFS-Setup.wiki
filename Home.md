@@ -32,4 +32,3 @@ Esta documentação detalha o processo de configuração de um sistema de arquiv
 - Documentar todo o processo para referência futura e melhoria contínua.
 
 ---
-🔍 Para mais detalhes, consulte a [Wiki do Projeto NFS-Setup](https://github.com/joanacristinacs/NFS-Setup/wiki).
